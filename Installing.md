@@ -5,8 +5,6 @@
 I assume that you have a full LAMP installation. If not, simply run 
 
 ```
-#!bash
-
 sudo apt-get install php5 mysql-server apache2
 ```
 
@@ -16,8 +14,6 @@ simple steps.
 First, wget the Installer:
 
 ```
-#!bash
-
 git clone https://github.com/Alphasquare/Alphasquare.git
 ```
 
@@ -26,7 +22,6 @@ Second, acquire a copy of the SQL dump. It is located in the SQL folder.
 Third, make the script in the root, called installer.sh, executable. Run it right after WITH sudo. Do not forget that.
 
 ```
-#!bash
 
 sudo 'installer.sh'
 ```
