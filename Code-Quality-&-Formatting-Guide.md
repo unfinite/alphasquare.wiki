@@ -1,6 +1,6 @@
 # Code Quality & Formatting Guide
 
-Alphasquare uses the [CodeIgniter PHP framework](https://ellislab.com/codeigniter/). Please see CodeIgniter's [user guide](https://ellislab.com/codeigniter/user-guide/).
+Mxious uses the [CodeIgniter PHP framework](https://ellislab.com/codeigniter/). Please see CodeIgniter's [user guide](https://ellislab.com/codeigniter/).
 
 The following should be at the top of PHP-only files (e.g., controllers, models, libraries, and helpers):
 
@@ -108,6 +108,13 @@ The functions should be organized in this order:
 3. Getters/setters (e.g. each get/set paired, in order of variable declaration)
 4. Procedures
 5. Functions.
+
+### All classes (models, controllers, etc)
+
+All classes, due to CI's spec, must start with an uppercase letter on the filename.
+Prefixed classes must start like so
+
+    MY_Theclass.php
 
 ### Controllers
 
