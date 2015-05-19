@@ -1,5 +1,3 @@
-# Code Quality & Formatting Guide
-
 Mxious uses the [CodeIgniter PHP framework](https://ellislab.com/codeigniter/). Please see CodeIgniter's [user guide](https://ellislab.com/codeigniter/).
 
 The following should be at the top of PHP-only files (e.g., controllers, models, libraries, and helpers):
